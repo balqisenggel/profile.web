@@ -1,0 +1,247 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#fdf6f9;
+color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#ffd6e7;
+transition:0.3s;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#444;
+font-weight:bold;
+}
+
+#modeToggle{
+padding:6px 10px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* STICKY NAVBAR */
+
+.sticky{
+position:fixed;
+top:0;
+width:100%;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+z-index:1000;
+}
+
+/* HOME */
+
+.home{
+text-align:center;
+padding:80px;
+background:#ffeaf3;
+}
+
+.foto{
+width:200px;
+height:200px;
+border-radius:10px;
+margin-bottom:20px;
+object-fit:cover;
+}
+
+/* ABOUT */
+
+.about{
+padding:60px;
+text-align:center;
+}
+
+.tentang{
+max-width:700px;
+margin:auto;
+margin-bottom:30px;
+line-height:1.6;
+}
+
+.card{
+background:white;
+padding:20px;
+max-width:400px;
+margin:20px auto;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* SKILL BAR */
+
+.bar{
+background:#eee;
+height:10px;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.html{
+height:10px;
+width:80%;
+background:#6c5cf6;
+border-radius:10px;
+}
+
+.css{
+height:10px;
+width:80%;
+background:#6c5cf6;
+border-radius:10px;
+}
+
+.python{
+height:10px;
+width:90%;
+background:#6c5cf6;
+border-radius:10px;
+}
+
+/* PROJECT */
+
+.project{
+padding:60px;
+text-align:center;
+background:#fff1f7;
+}
+
+.project-card{
+background:white;
+padding:20px;
+width:300px;
+margin:auto;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.project-card img{
+width:100%;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+/* KONTAK */
+
+.kontak{
+padding:60px;
+text-align:center;
+}
+
+.email{
+margin-top:10px;
+}
+
+.pesan{
+margin-top:30px;
+}
+
+form{
+max-width:400px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+margin-top:20px;
+}
+
+input, textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+padding:10px;
+background:#6c5cf6;
+border:none;
+border-radius:5px;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#ffd6e7;
+}
+
+/* DARK MODE */
+
+.dark{
+background:#1e1e1e;
+color:white;
+}
+
+.dark nav{
+background:#333;
+}
+
+.dark nav a{
+color:white;
+}
+
+.dark .home{
+background:#2a2a2a;
+}
+
+.dark .about{
+background:#1e1e1e;
+}
+
+.dark .project{
+background:#2a2a2a;
+}
+
+.dark .kontak{
+background:#1e1e1e;
+}
+
+.dark .card{
+background:#2c2c2c;
+color:white;
+}
+
+.dark .project-card{
+background:#2c2c2c;
+color:white;
+}
+
+.dark input,
+.dark textarea{
+background:#444;
+color:white;
+border:1px solid #666;
+}
+
+.dark footer{
+background:#333;
+color:white;
+}
